@@ -16,7 +16,7 @@ relatedSlugs:
   - "citizen-vs-seiko"
   - "what-watch-should-i-buy-first"
   - "how-to-buy-a-watch-under-1000"
-  - "are-homage-watches-worth-buying"
+  - "what-should-my-second-watch-be"
 faqs:
   - q: "How many watches do I need to have a 'collection'?"
     a: "Three is widely considered the practical minimum, one everyday, one dressy, one sporty. Forum consensus and collector surveys cluster around 3, 7 as the sweet spot for people who actually wear their watches. You don't need more than five to cover virtually every occasion under $1,000."
