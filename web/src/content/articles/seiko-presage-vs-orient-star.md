@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "orient-bambino-vs-seiko-presage"
   - "tissot-prx-vs-seiko-presage"
+  - "seiko-vs-citizen-vs-orient"
   - "citizen-vs-seiko"
-  - "nh35-vs-eta-2824"
 faqs:
   - q: "Is Orient Star better than Seiko Presage?"
     a: "Dollar for dollar, Orient Star generally offers more decoration - exhibition casebacks, power reserve displays, and finer bracelet finishing - at a comparable price. Seiko Presage counters with more dial options, wider retailer availability, and stronger resale recognition. 'Better' depends on what you value."

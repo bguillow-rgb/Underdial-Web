@@ -14,9 +14,9 @@ publishedAt: "2026-07-21"
 author: "Underdial"
 relatedSlugs:
   - "citizen-vs-seiko"
+  - "seiko-vs-citizen-vs-orient"
   - "bulova-vs-seiko"
   - "hamilton-vs-seiko"
-  - "hamilton-vs-tissot"
 faqs:
   - q: "Is Tissot better quality than Seiko?"
     a: "Neither brand is objectively better, they excel in different ways. Tissot delivers consistent Swiss Made finishing and sapphire crystal across most of its line. Seiko manufactures nearly everything in-house, including movements, dials, and crystals, which is extraordinarily rare at any price. Quality per dollar favors Seiko; Swiss prestige and polish favor Tissot."

@@ -16,7 +16,7 @@ relatedSlugs:
   - "seiko-presage-vs-orient-star"
   - "tissot-prx-vs-seiko-presage"
   - "seiko-5-vs-orient-bambino"
-  - "best-dress-watch-under-500"
+  - "seiko-vs-citizen-vs-orient"
 faqs:
   - q: "Is the Orient Bambino or Seiko Presage better for a first automatic watch?"
     a: "The Orient Bambino is the easier first buy, lower price, simpler aesthetic, and a proven in-house movement. The Seiko Presage suits buyers who want something more visually distinctive and can stretch to $300, $450."
