@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "is-seiko-prospex-worth-buying"
   - "is-seiko-turtle-worth-buying"
+  - "seiko-5-sports-vs-seiko-prospex"
   - "seiko-prospex-vs-citizen-promaster"
-  - "christopher-ward-vs-seiko"
 faqs:
   - q: "What is the main difference between the Seiko Turtle and Seiko Samurai?"
     a: "The Turtle has a vintage cushion-shaped case (45mm, ~48mm lug-to-lug) inspired by the 1976 6309 diver and runs the 4R36 with a day/date display. The Samurai has an angular, faceted case (~43, 44mm) with a more aggressive look, runs the 4R35 with date only, and sits slightly slimmer on the wrist."
