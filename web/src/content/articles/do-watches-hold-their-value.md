@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "is-certina-ds-action-worth-buying"
   - "is-hamilton-jazzmaster-worth-buying"
+  - "is-mido-ocean-star-worth-buying"
   - "is-swatch-worth-buying"
-  - "is-tissot-seastar-worth-buying"
 faqs:
   - q: "Do Seiko watches hold their value?"
     a: "Standard Seiko models depreciate like most production watches. However, discontinued references such as the SKX007 and SARB017 now trade above their original retail prices due to collector demand. Limited editions and Prospex dive models tend to hold value better than everyday catalogue pieces."

@@ -14,9 +14,9 @@ publishedAt: "2026-11-15"
 author: "Underdial"
 relatedSlugs:
   - "is-seiko-turtle-worth-buying"
+  - "is-mido-ocean-star-worth-buying"
   - "is-tissot-seastar-worth-buying"
   - "is-citizen-a-good-watch-brand"
-  - "is-orient-kamasu-worth-buying"
 faqs:
   - q: "Is the Seiko SKX007 still being made?"
     a: "No. Seiko discontinued the SKX007 in 2019 after a production run that began in 1996. It is only available on the secondary (used) market."

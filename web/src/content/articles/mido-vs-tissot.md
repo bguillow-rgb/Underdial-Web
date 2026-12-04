@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "longines-vs-hamilton"
   - "frederique-constant-vs-tissot"
+  - "is-mido-ocean-star-worth-buying"
   - "longines-vs-tissot"
-  - "oris-vs-longines"
 faqs:
   - q: "Are Mido and Tissot the same brand?"
     a: "No, they are separate brands but both owned by the Swatch Group. They share movement architecture (the Powermatic 80 platform) but operate distinct design identities, price tiers, and distribution strategies. Mido leans quieter and more classic; Tissot is broader and more mass-market."
