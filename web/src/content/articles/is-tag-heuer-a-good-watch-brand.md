@@ -14,9 +14,9 @@ publishedAt: "2026-12-08"
 author: "Underdial"
 relatedSlugs:
   - "is-certina-ds-action-worth-buying"
+  - "is-alpina-a-good-watch-brand"
   - "is-christopher-ward-a-good-watch-brand"
   - "is-glycine-a-good-watch-brand"
-  - "is-hamilton-a-good-watch-brand"
 faqs:
   - q: "Is TAG Heuer considered a luxury watch brand?"
     a: "Yes. TAG Heuer sits in the accessible-luxury or mid-luxury tier of Swiss watchmaking, above Tissot and Hamilton, but below Omega and Rolex. It is a legitimate Swiss manufacture with real in-house movements and racing heritage dating to 1860."

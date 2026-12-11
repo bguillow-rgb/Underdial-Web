@@ -16,7 +16,7 @@ relatedSlugs:
   - "is-hamilton-a-good-watch-brand"
   - "is-laco-a-good-watch-brand"
   - "is-mido-a-good-watch-brand"
-  - "is-certina-ds-action-worth-buying"
+  - "is-alpina-a-good-watch-brand"
 faqs:
   - q: "Is Tissot considered a luxury watch brand?"
     a: "Tissot is classified as entry-level Swiss luxury, it carries the legally protected 'Swiss Made' label and over 170 years of heritage, but it sits below mid-luxury brands like Longines and TAG Heuer in terms of price and prestige. Think of it as the top of the accessible tier, not the bottom of the luxury one."

@@ -14,9 +14,9 @@ publishedAt: "2026-12-01"
 author: "Underdial"
 relatedSlugs:
   - "is-laco-a-good-watch-brand"
+  - "is-alpina-a-good-watch-brand"
   - "is-certina-ds-action-worth-buying"
   - "is-oris-a-good-watch-brand"
-  - "is-tissot-prx-worth-buying"
 faqs:
   - q: "What movement does the Junghans Max Bill use?"
     a: "The Max Bill Automatic uses the Junghans J800.1 caliber, which is based on a Swiss ETA/Sellita platform. It is not an in-house movement. The Mega radio-controlled models use a Junghans-branded quartz module synchronized to a DCF77 atomic signal."
