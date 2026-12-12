@@ -13,10 +13,10 @@ quickAnswer: "For most buyers, black is the most versatile dial color, it works 
 publishedAt: "2026-08-25"
 author: "Underdial"
 relatedSlugs:
+  - "watch-strap-color-guide"
   - "watch-strap-types-guide"
   - "field-watch-vs-dive-watch"
   - "how-to-build-a-watch-rotation"
-  - "is-a-dive-watch-worth-it"
 faqs:
   - q: "Is a black or blue dial more versatile?"
     a: "Black edges out blue for pure versatility -- it transitions from a gym to a boardroom without a second thought. Blue is a close second and adds more character, but very bright blues can feel casual-only. Navy blue is nearly as flexible as black."
