@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "are-homage-watches-worth-buying"
   - "are-skeleton-watches-worth-buying"
+  - "is-a-tonneau-watch-worth-buying"
   - "is-casio-mtp-worth-buying"
-  - "is-citizen-a-good-watch-brand"
 faqs:
   - q: "Do two-tone watches look cheap?"
     a: "They can, but they don't have to. The difference is in the base metal and plating thickness. A Seiko or Citizen two-tone uses decent-gauge PVD over solid 316L stainless steel, it reads refined. A thin-plated fashion-brand version wears off fast and reads cheap."
