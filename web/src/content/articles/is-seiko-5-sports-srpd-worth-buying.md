@@ -13,10 +13,10 @@ quickAnswer: "Yes. The Seiko 5 Sports SRPD is the strongest automatic dive-style
 publishedAt: "2026-12-13"
 author: "Underdial"
 relatedSlugs:
+  - "is-citizen-promaster-diver-worth-buying"
   - "is-mido-ocean-star-worth-buying"
   - "is-seiko-prospex-worth-buying"
   - "is-seiko-skx007-worth-buying"
-  - "is-seiko-snk809-worth-buying"
 faqs:
   - q: "Is the Seiko 5 Sports SRPD a real dive watch?"
     a: "No. The SRPD is rated to 100m but lacks ISO 6425 certification and a screw-down crown, so it's a dive-style sports watch rather than a certified diving instrument. For actual scuba use, step up to Seiko Prospex (200m, ISO-certified)."
