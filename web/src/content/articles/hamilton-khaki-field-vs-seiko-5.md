@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "orient-vs-hamilton"
   - "hamilton-vs-seiko"
+  - "is-hamilton-khaki-field-worth-buying"
   - "is-seiko-alpinist-worth-buying"
-  - "longines-vs-hamilton"
 faqs:
   - q: "Is the Hamilton Khaki Field worth buying over the Seiko 5?"
     a: "Yes, if you're near the $450-$500 mark and want Swiss-made quality, sapphire crystal, and an 80-hour power reserve in a genuinely versatile case. The Seiko 5 is the better buy if budget is tighter or you want more dial variety."

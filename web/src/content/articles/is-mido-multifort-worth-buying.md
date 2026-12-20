@@ -14,9 +14,9 @@ publishedAt: "2026-11-27"
 author: "Underdial"
 relatedSlugs:
   - "is-hamilton-jazzmaster-worth-buying"
+  - "is-hamilton-khaki-field-worth-buying"
   - "is-tissot-prx-worth-buying"
   - "is-hamilton-khaki-aviation-worth-buying"
-  - "is-mido-ocean-star-worth-buying"
 faqs:
   - q: "What movement does the Mido Multifort use?"
     a: "Most Multifort references run Mido's Caliber 80, a movement based on the ETA 2824-2 platform but tuned for an 80-hour power reserve. Some variants use the COSC-certified Caliber 80 Si with a silicon balance spring for improved accuracy and shock resistance."

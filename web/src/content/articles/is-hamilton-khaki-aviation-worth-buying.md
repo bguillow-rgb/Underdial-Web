@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "is-mido-multifort-worth-buying"
   - "is-seiko-alpinist-worth-buying"
+  - "is-hamilton-khaki-field-worth-buying"
   - "is-laco-a-good-watch-brand"
-  - "is-alpina-a-good-watch-brand"
 faqs:
   - q: "What movement is in the Hamilton Khaki Aviation?"
     a: "Most current Khaki Aviation models run the H-10 automatic caliber, a Swatch Group movement based on the ETA 2892 platform, offering an 80-hour power reserve and roughly ±10 s/day accuracy. Some entry models use the H-50 hand-wind caliber."
