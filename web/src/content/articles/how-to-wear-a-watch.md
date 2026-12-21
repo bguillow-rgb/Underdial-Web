@@ -13,10 +13,10 @@ quickAnswer: "Wear a watch on your non-dominant wrist, left for right-handers, r
 publishedAt: "2026-09-16"
 author: "Underdial"
 relatedSlugs:
+  - "citizen-vs-tissot"
   - "field-watch-vs-dive-watch"
   - "pilot-watch-vs-field-watch"
   - "pre-owned-watch-vs-new"
-  - "seiko-5-vs-orient-bambino"
 faqs:
   - q: "Which wrist should you wear a watch on?"
     a: "Convention is the non-dominant wrist, left for right-handers, right for left-handers. The main reason is practical: it keeps the crown accessible and protects the watch from knocks. That said, there's no firm rule; wear it wherever it's comfortable."
