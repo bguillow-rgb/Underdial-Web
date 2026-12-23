@@ -13,10 +13,10 @@ quickAnswer: "Quartz watches typically last 20, 30 years with basic battery upke
 publishedAt: "2026-07-13"
 author: "Underdial"
 relatedSlugs:
+  - "are-quartz-watches-worth-buying"
   - "automatic-vs-quartz-watch-under-1000"
   - "how-often-to-service-a-watch"
   - "is-a-mechanical-watch-worth-it"
-  - "is-junghans-max-bill-worth-buying"
 faqs:
   - q: "How long does a quartz watch last?"
     a: "A well-made quartz watch typically lasts 20, 30 years. The movement itself is durable, but batteries need replacing every 2, 5 years. The long-term weak point is the electronic circuit board, once proprietary chips become unavailable, repairs may become impossible."

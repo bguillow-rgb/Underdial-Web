@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "are-homage-watches-worth-buying"
   - "is-a-dive-watch-worth-it"
+  - "are-quartz-watches-worth-buying"
   - "are-skeleton-watches-worth-buying"
-  - "is-a-two-tone-watch-worth-buying"
 faqs:
   - q: "What is a tonneau watch?"
     a: "A tonneau watch has a barrel-shaped case, curved or convex on both the left and right sides, narrowing slightly at the top and bottom. The name comes from the French word for barrel. It sits between a true rectangle and a round case in profile."

@@ -14,9 +14,9 @@ publishedAt: "2026-06-22"
 author: "Underdial"
 relatedSlugs:
   - "seiko-5-sports-vs-seiko-presage"
+  - "are-quartz-watches-worth-buying"
   - "christopher-ward-vs-seiko"
   - "hamilton-khaki-field-vs-seiko-5"
-  - "how-to-read-watch-specs"
 faqs:
   - q: "What is the difference between sapphire and mineral crystal on a watch?"
     a: "Sapphire crystal is lab-grown synthetic corundum, rating 9 on the Mohs hardness scale, nearly as hard as diamond. Mineral crystal is tempered glass, rating around 5-6 on the same scale. Sapphire resists almost all everyday scratches; mineral will show marks from keys, desks, and grit within months of regular wear."

@@ -14,9 +14,9 @@ publishedAt: "2026-11-06"
 author: "Underdial"
 relatedSlugs:
   - "solar-watch-explained"
+  - "are-quartz-watches-worth-buying"
   - "are-skeleton-watches-worth-buying"
   - "is-a-mechanical-watch-worth-it"
-  - "is-orient-bambino-worth-buying"
 faqs:
   - q: "What is an exhibition caseback on a watch?"
     a: "An exhibition caseback (also called a display caseback or see-through caseback) replaces the solid metal back of a watch with a transparent window -- usually mineral or sapphire crystal -- so you can see the movement, rotor, and decorative finishing inside."

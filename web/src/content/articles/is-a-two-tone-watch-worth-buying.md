@@ -13,10 +13,10 @@ quickAnswer: "Yes, a two-tone watch is worth buying if you want gold-touched war
 publishedAt: "2026-12-09"
 author: "Underdial"
 relatedSlugs:
+  - "are-quartz-watches-worth-buying"
   - "are-homage-watches-worth-buying"
   - "are-skeleton-watches-worth-buying"
   - "gold-vs-silver-watch"
-  - "is-a-tonneau-watch-worth-buying"
 faqs:
   - q: "Do two-tone watches look cheap?"
     a: "They can, but they don't have to. The difference is in the base metal and plating thickness. A Seiko or Citizen two-tone uses decent-gauge PVD over solid 316L stainless steel, it reads refined. A thin-plated fashion-brand version wears off fast and reads cheap."
