@@ -14,9 +14,9 @@ publishedAt: "2026-09-29"
 author: "Underdial"
 relatedSlugs:
   - "best-watch-for-small-wrists"
+  - "best-watch-under-1000-for-women"
   - "watch-case-size-38mm-vs-40mm-vs-42mm"
   - "watch-size-guide-wrist-fit"
-  - "automatic-vs-quartz-watch-under-1000"
 faqs:
   - q: "What watch size is right for a large wrist?"
     a: "For wrists measuring 7.5 inches (19cm) and above, case diameters of 42, 45mm generally look proportionate. Lug-to-lug distance matters just as much as diameter, anything under 52mm sits comfortably on most large wrists without the ends hanging over."

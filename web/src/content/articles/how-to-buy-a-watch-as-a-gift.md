@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "best-graduation-watch-under-500"
   - "best-travel-watch-under-500"
+  - "best-watch-under-1000-for-women"
   - "orient-vs-hamilton"
-  - "oris-vs-longines"
 faqs:
   - q: "What watch size is safe to buy as a gift without knowing the recipient's wrist?"
     a: "A 38, 40mm case diameter is the most universally flattering size for men's or unisex gifting. It sits proportionally on smaller wrists and doesn't look undersized on average wrists. Avoid going above 42mm unless you're certain the recipient prefers a larger watch."
