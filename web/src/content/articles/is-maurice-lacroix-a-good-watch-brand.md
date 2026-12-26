@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "is-christopher-ward-a-good-watch-brand"
   - "is-hamilton-a-good-watch-brand"
+  - "is-baume-mercier-a-good-watch-brand"
   - "is-certina-ds-action-worth-buying"
-  - "is-fossil-a-good-watch-brand"
 faqs:
   - q: "Is Maurice Lacroix a luxury watch brand?"
     a: "It sits at the accessible end of Swiss luxury, above Tissot and Hamilton on price, but well below Omega or TAG Heuer. Watch press generally praises it for mechanical value and good finishing relative to its price segment."

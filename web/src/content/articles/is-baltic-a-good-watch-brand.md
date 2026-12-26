@@ -15,8 +15,8 @@ author: "Underdial"
 relatedSlugs:
   - "are-fashion-watches-worth-buying"
   - "is-alpina-a-good-watch-brand"
+  - "is-baume-mercier-a-good-watch-brand"
   - "is-certina-ds-action-worth-buying"
-  - "is-christopher-ward-a-good-watch-brand"
 faqs:
   - q: "Where are Baltic watches made?"
     a: "Baltic watches are designed in France and assembled in Besançon, France. Components are manufactured in China, while straps and accessories are made in Italy."

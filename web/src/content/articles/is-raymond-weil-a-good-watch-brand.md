@@ -16,7 +16,7 @@ relatedSlugs:
   - "is-hamilton-a-good-watch-brand"
   - "is-mido-a-good-watch-brand"
   - "is-tissot-a-good-watch-brand"
-  - "is-certina-ds-action-worth-buying"
+  - "is-baume-mercier-a-good-watch-brand"
 faqs:
   - q: "Is Raymond Weil considered a luxury watch brand?"
     a: "Raymond Weil sits at the entry end of the Swiss luxury tier, above fashion and lifestyle brands but below Omega or TAG Heuer. It's often described as an accessible luxury brand, sharing shelf space with Tissot and Longines."
