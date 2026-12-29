@@ -13,10 +13,10 @@ quickAnswer: "Yes, for most buyers the Seiko Presage Style60's is worth it. At $
 publishedAt: "2026-12-24"
 author: "Underdial"
 relatedSlugs:
+  - "is-seiko-presage-style60s-gmt-worth-buying"
   - "is-seiko-alpinist-worth-buying"
   - "is-seiko-presage-cocktail-time-worth-buying"
   - "is-seiko-presage-worth-buying"
-  - "is-seiko-prospex-worth-buying"
 faqs:
   - q: "What is the difference between the Seiko Presage Style60's and the Cocktail Time?"
     a: "Style60's draws on Seiko's 1960s Crown Chronograph silhouette, rounder, sportier, with a bezel and a boxed crystal, while Cocktail Time leans into maximalist sunburst dials made for formal settings. Style60's is the more versatile daily wearer; Cocktail Time has the more visually dramatic dial."
