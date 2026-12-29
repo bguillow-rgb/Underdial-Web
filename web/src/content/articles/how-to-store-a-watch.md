@@ -14,9 +14,9 @@ publishedAt: "2026-09-09"
 author: "Underdial"
 relatedSlugs:
   - "do-i-need-a-watch-box"
+  - "best-automatic-watch-under-500"
   - "best-sports-watch-under-500"
   - "best-watch-under-1000-for-women"
-  - "how-to-wind-a-watch"
 faqs:
   - q: "Is it okay to store watches in their original boxes?"
     a: "Yes, manufacturer boxes are fine short-term, but they often lack ventilation and stack poorly. Once you own more than two or three watches, a proper multi-slot watch box or roll makes daily access and rotation much easier."

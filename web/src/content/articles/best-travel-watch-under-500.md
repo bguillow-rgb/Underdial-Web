@@ -14,9 +14,9 @@ publishedAt: "2026-10-04"
 author: "Underdial"
 relatedSlugs:
   - "best-watch-under-1000-for-women"
+  - "best-automatic-watch-under-500"
   - "best-sports-watch-under-500"
   - "how-to-buy-a-watch-as-a-gift"
-  - "how-to-buy-a-watch-under-1000"
 faqs:
   - q: "Do I need a GMT watch for travel?"
     a: "Not necessarily. A GMT complication is genuinely useful if you're tracking two time zones simultaneously, useful for frequent flyers or remote workers. But for most casual travelers, a durable, legible single-zone watch is perfectly sufficient. You can always set your watch to local time on arrival."
