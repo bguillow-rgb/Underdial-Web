@@ -14,9 +14,9 @@ publishedAt: "2026-12-29"
 author: "Underdial"
 relatedSlugs:
   - "best-sports-watch-under-500"
+  - "best-automatic-watch-under-300"
   - "best-dress-watch-under-500"
   - "best-travel-watch-under-500"
-  - "best-watch-under-1000-for-women"
 faqs:
   - q: "What is the best automatic watch under $500?"
     a: "For most buyers, the Hamilton Khaki Field Automatic is the benchmark -- Swiss-made, sapphire crystal, 80-hour power reserve, and a versatile field-watch aesthetic for around $495. For pure dive-watch value, the Orient Kamasu delivers sapphire and 200m water resistance under $350."

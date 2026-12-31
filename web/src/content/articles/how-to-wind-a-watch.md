@@ -14,9 +14,9 @@ publishedAt: "2026-09-02"
 author: "Underdial"
 relatedSlugs:
   - "best-automatic-watch-under-500"
+  - "best-automatic-watch-under-300"
   - "best-sports-watch-under-500"
   - "best-watch-under-1000-for-women"
-  - "hamilton-khaki-field-vs-seiko-5"
 faqs:
   - q: "Can you overwind an automatic watch?"
     a: "No. Modern automatic watches have a slipping-clutch mechanism that disengages when the mainspring is fully wound, so the crown just turns freely without adding tension. You cannot break the spring by winding too much -- but repeatedly winding past the slip point does add unnecessary wear to the clutch over years."
