@@ -14,9 +14,9 @@ publishedAt: "2027-01-01"
 author: "Underdial"
 relatedSlugs:
   - "seiko-5-sports-vs-seiko-presage"
+  - "seiko-vs-longines"
   - "tissot-prx-vs-seiko-presage"
   - "christopher-ward-vs-seiko"
-  - "hamilton-khaki-field-vs-seiko-5"
 faqs:
   - q: "What is the difference between Seiko 5 Sports, Presage, and Prospex?"
     a: "Seiko 5 Sports is the entry-level automatic line for everyday sport-casual wear. Presage is the dress line, distinguished by high-craft dials in enamel, porcelain, or lacquer. Prospex is the professional tool-watch line, built for diving and outdoor use, with ISO-rated water resistance and more durable case construction."

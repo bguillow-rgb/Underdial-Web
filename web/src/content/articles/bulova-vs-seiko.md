@@ -16,7 +16,7 @@ relatedSlugs:
   - "timex-vs-seiko"
   - "casio-vs-seiko"
   - "citizen-vs-seiko"
-  - "seiko-vs-orient-watch"
+  - "seiko-vs-longines"
 faqs:
   - q: "Is Bulova a better brand than Seiko?"
     a: "Neither brand is strictly 'better', they excel in different areas. Seiko leads in movement variety, dive watches, and long-term collector value. Bulova leads in bold design and its proprietary Precisionist quartz accuracy. For most first-time buyers, Seiko's deeper entry-level catalogue gives it the edge."

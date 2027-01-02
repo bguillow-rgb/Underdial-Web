@@ -16,7 +16,7 @@ relatedSlugs:
   - "citizen-vs-seiko"
   - "bulova-vs-seiko"
   - "seiko-vs-citizen-vs-orient"
-  - "timex-vs-seiko"
+  - "seiko-vs-longines"
 faqs:
   - q: "Is Casio or Seiko better quality?"
     a: "They excel in different areas. Casio leads in quartz accuracy, shock resistance, and feature density at low prices. Seiko leads in finishing quality, automatic movement engineering, and design variety. Neither is universally 'better' -- it depends on whether you value utility or craftsmanship more."

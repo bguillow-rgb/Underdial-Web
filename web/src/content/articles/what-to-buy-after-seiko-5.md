@@ -16,7 +16,7 @@ relatedSlugs:
   - "bulova-vs-seiko"
   - "casio-vs-seiko"
   - "nh35-vs-eta-2824"
-  - "timex-vs-seiko"
+  - "seiko-vs-longines"
 faqs:
   - q: "Is the Seiko 5 worth keeping after I upgrade?"
     a: "Yes. The Seiko 5 makes a great rotation beater even after you've moved up. Its low stakes mean you wear it hard, to the beach, the gym, rainy commutes, without anxiety. Many collectors keep theirs for years as the go-anywhere piece."
